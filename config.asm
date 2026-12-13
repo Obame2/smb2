@@ -39,7 +39,7 @@ COMPATIBILITY = 1
 ; within them to the end, making it easier to add your own code anywhere.
 ; ...but it might also cause problems if data gets relocated
 ; when it isn't properly pointed to.
-PRESERVE_UNUSED_SPACE = 1
+PRESERVE_UNUSED_SPACE = 0
 
 
 ; ----------------------------------------
@@ -87,7 +87,7 @@ ENDIF
 
 
 ; Show all 8 frames of CHR cycling animation
-; FIX_CHR_CYCLE = 1
+ FIX_CHR_CYCLE = 1
 
 ; Fixes the POW falling log glitch
 ; FIX_POW_LOG_GLITCH = 1
@@ -96,7 +96,7 @@ ENDIF
 ; FIX_CLIMB_ZIP = 1
 
 ; Fixes green platform tiles in Subspace
-; FIX_SUBSPACE_TILES = 1
+ FIX_SUBSPACE_TILES = 1
 
 ; Fixes rare softlock when Fryguy doesn't create all four mini flames
 ; FIX_FRYGUY_SPLIT_COUNT = 1
@@ -113,7 +113,7 @@ ENDIF
 ; DISABLE_BONUS_CHANCE = 1
 
 ; Go to the Charater Select screen after death
-; CHARACTER_SELECT_AFTER_DEATH = 1
+ CHARACTER_SELECT_AFTER_DEATH = 1
 
 ; Respawn at the beginning of the area instead of dying
 ; RESPAWN_INSTEAD_OF_DEATH = 1
@@ -122,14 +122,14 @@ ENDIF
 ; NOTE: The prototype underground music requires the shortened prototype ending music to fit
 ; everything in the music header table. Use EXPAND_MUSIC to remove this restriction.
 ; PROTOTYPE_DPCM_SAMPLES = 1
-; PROTOTYPE_INSTRUMENTS = 1
+ PROTOTYPE_INSTRUMENTS = 1
 ; PROTOTYPE_MUSIC_STARMAN = 1
 ; PROTOTYPE_MUSIC_UNDERGROUND = 1
 ; PROTOTYPE_MUSIC_ENDING = 1
 
 ; Include debugging tools
 ; (push Select to open the debug menu)
-; DEBUG = 1
+ DEBUG = 1
 
 ; Include controller 2 debug features
 ; (@TODO: explain usage)
@@ -144,7 +144,7 @@ ENDIF
 
 ; Expand PRG and/or CHR to max capacity
 ; EXPAND_PRG = 1
-; EXPAND_CHR = 1
+ EXPAND_CHR = 1
 
 ; Use MMC5 (mapper 5) instead of MMC3 (mapper 4)
 ; Based on RetroRain's MMC5 patch (https://www.romhacking.net/hacks/2568)
@@ -161,7 +161,7 @@ ENDIF
 ; PAD_TITLE_SCREEN_PPU_DATA = 1
 
 ; Expands various lookup tables so that more values can be added
-; EXPAND_TABLES = 1
+ EXPAND_TABLES = 1
 
 ; Skip unnecessary bonus chance RAM copy
 ; BONUS_CHANCE_RAM_CLEANUP = 1
@@ -179,7 +179,7 @@ ENDIF
 ; ENABLE_LEVEL_OBJECT_MODE = 1
 
 ; Enables additional level engine features
-; LEVEL_ENGINE_UPGRADES = 1
+ LEVEL_ENGINE_UPGRADES = 1
 
 ; Enables quicksand tile behavior outside of worlds 2 and 6
 ; ALWAYS_ALLOW_QUICKSAND = 1
