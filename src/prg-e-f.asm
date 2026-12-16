@@ -3566,6 +3566,12 @@ CharacterTiles_Climb:
 	.db $1C ; $28
 	.db $1E ; $29
 
+CharacterTiles_Door:
+	.db $0C ; $30
+	.db $0C ; $31
+	.db $0C ; $32
+	.db $0C ; $33
+
 CharacterTiles_PrincessJumpBody:
 	.db $B4 ; $2a
 	.db $B6 ; $2b
